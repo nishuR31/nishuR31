@@ -1,6 +1,6 @@
 <!-- ============================================================
      nishuR31 · GitHub Profile README
-     Structure: Profile → Focus → Stack → Projects → DSA → Analytics
+     Structure: Profile → Focus → Stack → Projects → Analytics → Trophies
      ============================================================ -->
 
 <div align="center">
@@ -10,7 +10,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0D1117&text=Nishan%20Rajak&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=nishuR31%20%C2%B7%20Backend%20%C2%B7%20Systems%20%C2%B7%20Full-Stack%20Engineering&descAlignY=62&descSize=17" width="100%" alt="Nishan Rajak profile header"/>
 </picture>
 
-### Backend Developer · Full-Stack Builder · Student · DevOps
+<p><strong>Backend Developer · Full-Stack Builder · Student · DevOps</strong></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1300&color=9D50FF&center=true&vCenter=true&width=1000&lines=Building+scalable+systems+from+scratch;Backend+%7C+APIs+%7C+Databases+%7C+Queues+%7C+Realtime;React+%7C+Node.js+%7C+Fastify+%7C+PostgreSQL+%7C+Redis;DevOps+%7C+IoT+%7C+Edge+Systems+%7C+Developer+Tooling;Always+learning%2C+always+shipping" alt="Dynamic engineering tagline"/>
 
@@ -21,6 +21,16 @@
 [![Contribution Snake](https://img.shields.io/github/actions/workflow/status/nishuR31/nishuR31/snake.yml?label=Contribution%20Snake&logo=github&style=flat-square)](https://github.com/nishuR31/actions)
 [![Open Source](https://img.shields.io/badge/Open%20Source-8A2BE2?logo=opensourceinitiative&logoColor=white&style=flat-square)](https://github.com/nishuR31)
 
+<p>
+<a href="#about">About</a> ·
+<a href="#engineering-focus">Focus</a> ·
+<a href="#tech-stack">Stack</a> ·
+<a href="#featured-engineering-work">Projects</a> ·
+<a href="#github-analytics">Analytics</a> ·
+<a href="#github-trophies">Trophies</a> ·
+<a href="#connect">Connect</a>
+</p>
+
 </div>
 
 ---
@@ -29,7 +39,7 @@
 
 <div align="center">
      <img src="nishur31.svg" width="100%" alt="Nishan Rajak"/>
-     
+
 <table>
 <tr>
 <td width="62%" valign="top">
@@ -40,7 +50,7 @@ I prefer building systems from first principles so I understand the internals ra
 
 - **Currently improving:** JavaScript, TypeScript, backend architecture, performance, and production engineering
 - **Backend:** Node.js, Fastify, Express.js, REST APIs, WebSockets, webhooks
-- **Data:** PostgreSQL, MongoDB, MySQL, Redis, Prisma, Mongoose
+- **Data:** PostgreSQL, MongoDB, Redis, Prisma, Mongoose
 - **Systems:** BullMQ, queues, caching, authentication/OAuth, CLI tooling
 - **Frontend:** React, HTML, CSS, Tailwind CSS, JSX, TSX
 - **Mobile / Edge:** Flutter, Dart, React Native, ESP32 and sensor-based systems
@@ -126,7 +136,6 @@ I prefer building systems from first principles so I understand the internals ra
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=flat-square)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white&style=flat-square)
 ![BullMQ](https://img.shields.io/badge/BullMQ-CB3837?style=flat-square)
@@ -156,20 +165,20 @@ I prefer building systems from first principles so I understand the internals ra
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white&style=flat-square)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white&style=flat-square)
 
-### AI, Data & Exploration
+<!-- ### AI, Data & Exploration
 
 ![ML/Data](https://img.shields.io/badge/ML%2FData-Python-3776AB?logo=python&logoColor=white&style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-Systems-6E56CF?style=flat-square)
 ![GraphRAG](https://img.shields.io/badge/GraphRAG-Exploration-8A2BE2?style=flat-square)
 ![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-00A98F?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_DB-FF6B6B?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_DB-FF6B6B?style=flat-square) -->
 
 ### OS & Development Environment
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white&style=flat-square)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white&style=flat-square)
 ![Termux](https://img.shields.io/badge/Termux-000000?logo=termux&logoColor=white&style=flat-square)
-![Vim](https://img.shields.io/badge/Vim-019733?logo=vim&logoColor=white&style=flat-square)
+![GNU Nano](https://img.shields.io/badge/GNU_Nano-4EAA25?logo=gnu&logoColor=white&style=flat-square)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white&style=flat-square)
 
 ---
@@ -178,9 +187,9 @@ I prefer building systems from first principles so I understand the internals ra
 
 <table>
 <tr>
-     
+
 <td width="25%" valign="top">
-     
+
 ### ghControl
 <a href="https://gh-ctrl.vercel.app">
 <img src="https://opengraph.githubassets.com/1/nishuR31/ghControl" width="100%" alt="ghControl repository preview"/>
@@ -194,7 +203,7 @@ GitHub-focused developer tooling exploring API integration, data management, cac
 
 </td>
 <td width="25%" valign="top">
-     
+
 ### FoodLoop
 <a href="https://foodloop-ai-drab.vercel.app">
 <img src="https://opengraph.githubassets.com/1/nishuR31/foodloop.ai" width="100%" alt="FoodLoop project preview"/></a>
@@ -203,7 +212,7 @@ Smart food monitoring and spoilage-management prototype combining IoT sensing, b
 
 **Stack:** ESP32 · Sensors · Backend API · Web Dashboard
 
-[Live Dashboard](https://github.com/nishuR31/foodloop.ai)
+[Live site](https://foodloop-ai-drab.vercel.app) · [Repository](https://github.com/nishuR31/foodloop.ai)
 
 </td>
 <td width="25%" valign="top">
@@ -230,7 +239,7 @@ Flutter-based embedded-development knowledge app for SBCs and MCUs, backed by a 
 
 Full-stack commerce project covering product flows, backend services and payment integration.
 
-**Stack:** React/Vite · Node.js · PostgreSQL · Graph
+**Stack:** React/Vite · Node.js · PostgreSQL · GraphQL
 
 [Repository](https://github.com/nishuR31/ranchi-synapsters)
 
@@ -245,9 +254,9 @@ Full-stack commerce project covering product flows, backend services and payment
 <img src="https://opengraph.githubassets.com/1/nishuR31/devDigest" width="100%" alt="Dev Digest repository preview"/>
 </a>
 
-Maths study platform covering lessons and youtube videos of Dr.Samir Kumar.
+Maths study platform with lessons and YouTube videos.
 
-**Stack:** React/Vite · Node.js 
+**Stack:** React/Vite · Node.js
 
 [Repository](https://github.com/nishuR31/devDigest)
 
@@ -268,13 +277,13 @@ Blogging and publishing project from the broader developer-tooling and product p
 </td>
 
 <td width="25%" valign="top">
-     
+
 ### Valor
 
 <a href="https://valor-fitness.vercel.app">
 <img src="https://opengraph.githubassets.com/1/nishuR31/gymManagement" width="100%" alt="Valor repository preview"/></a>
 
-Gym management project for gym owners.
+Gym management platform for owners and staff.
 
 **Focus:** Web · Backend · Database · Management
 
@@ -282,13 +291,13 @@ Gym management project for gym owners.
 
 </td>
 <td width="25%" valign="top">
-     
-### Shivanshirestaurantranchi
+
+### Shivansi Restaurant Ranchi
 
 <a href="https://shivansirestaurantranchi.vercel.app">
 <img src="https://opengraph.githubassets.com/1/nishuR31/shivansirestaurantranchi" width="100%" alt="Shivansi Restaurant repository preview"/></a>
 
-Restaurant management project for owner.
+Restaurant operations and management site.
 
 **Focus:** Web · Backend · Database · Management
 
@@ -299,13 +308,13 @@ Restaurant management project for owner.
 </tr>
 <tr>
 <td width="25%" valign="top">
-     
+
 ### NASMR
 
 <a href="https://nasmr-web.vercel.app">
 <img src="https://opengraph.githubassets.com/1/nishuR31/nasmr" width="100%" alt="NASMR repository preview"/></a>
 
-Project for civic engagement and reporting platform.
+Civic engagement and public reporting platform.
 
 **Focus:** Web · Backend · Database · Management
 
@@ -315,44 +324,44 @@ Project for civic engagement and reporting platform.
 
 
 <td width="25%" valign="top">
-     
+
 ### Nmoh
 
 <a href="https://nmoh.vercel.app">
 <img src="https://opengraph.githubassets.com/1/nishuR31/nmoh" width="100%" alt="Nmoh repository preview"/></a>
 
-Project for personal project commamd engagement and reporting platform.
+Personal project management and reporting platform.
 
 **Focus:** Web · Backend · Database · Management
 
-[Repository](https://github.com/nishuR31/nasmr)          
+[Repository](https://github.com/nishuR31/nmoh)
      </td>
 
 <td width="25%" valign="top">
-     
-### Github Recap
+
+### GitHub Recap
 
 <a href="https://nishur31.vercel.app">
 <img src="https://opengraph.githubassets.com/1/nishuR31/githubRecap" width="100%" alt="githubRecap repository preview"/></a>
 
-Project for my github recap  engagement and reporting platform.
+GitHub activity recap and reporting dashboard.
 
 **Focus:** Web · Backend · Database · Management
 
-[Repository](https://github.com/nishuR31/githubRecap)          
+[Repository](https://github.com/nishuR31/githubRecap)
      </td>
 <td width="25%" valign="top">
-     
+
 ### Memory Web
 
 <a href="https://memory-web2.vercel.app">
 <img src="https://opengraph.githubassets.com/1/nishuR31/Memory-Web2" width="100%" alt="Memory web repository preview"/></a>
 
-Project for tuger graph rag hackathon platform.
+GraphRAG hackathon project for memory and knowledge exploration.
 
-**Focus:** Web · Backend · Database · Management
+**Focus:** Web · GraphRAG · Knowledge graph
 
-[Repository](https://github.com/nishuR31/Memory-Web2)          
+[Repository](https://github.com/nishuR31/Memory-Web2)
      </td>
 
 </tr>
@@ -420,7 +429,7 @@ CLI/tooling project exploring developer productivity and command-line workflows.
 
 **Beat**
 
-Music beat wquilizer.
+Rhythm and audio experiment.
 
 [Repository](https://github.com/nishuR31/beat)
 
@@ -492,16 +501,17 @@ Music beat wquilizer.
 
 <div align="center">
 
-<p align="center">
-  <img src="https://circuit-g8ty.onrender.com/api/nishur31.svg" alt="Nishan's Commit Circuit" width="100%" />
-</p>
-<br/><br/>
-
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nishuR31/nishuR31/output/github-contribution-grid-snake-dark.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nishuR31/nishuR31/output/github-contribution-grid-snake.svg"/>
 <img src="https://raw.githubusercontent.com/nishuR31/nishuR31/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
 </picture>
+
+<br/><br/>
+
+<span id="github-trophies"></span>
+
+<img src="https://raw.githubusercontent.com/nishuR31/nishuR31/output/trophy.svg" width="100%" alt="GitHub trophies"/>
 
 </div>
 
@@ -551,19 +561,6 @@ Writing · Experiments · Development
 
 </tr>
 </table>
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<a href="https://github.com/nishuR31">
-<img src="https://github-profile-trophy-unserori.vercel.app/?username=nishuR31&theme=dracula&no-bg=true&no-frame=true&column=-1&margin-w=6" alt="GitHub trophies"/>
-
-</a>
-
 </div>
 
 ---
