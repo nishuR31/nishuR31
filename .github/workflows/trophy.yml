@@ -1,0 +1,50 @@
+
+
+name: Update GitHub trophies
+
+on:
+  schedule:
+    # 04:17 UTC daily — change the time if you want a different refresh window.
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  # Required only for the commit-back step below.
+  contents: write
+
+jobs:
+  trophy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@v4
+
+      - name: Generate trophy.svg
+        uses: nishur31/github-profile-trophy@main
+        with:
+          # Use YOUR_GITHUB_USERNAME, or ${{ github.repository_owner }} when
+          # this repository is the profile README repository.
+          username: nishur31
+          output_path: dist/trophy.svg
+          # GITHUB_TOKEN is enough for public stats. Use a PAT only when you
+          # need private contributions counted.
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: minecraft
+
+      - name: Push to GitHub Pages (output branch)
+        uses: crazy-max/ghaction-github-pages@v3
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Optional: keep the SVG as a downloadable workflow artifact instead of
+      # (or in addition to) committing it. Remove the commit step above if you
+      # only want the artifact.
+      #
+      # - name: Upload trophy artifact
+      #   uses: actions/upload-artifact@v4
+      #   with:
+      #     name: trophy
+      #     path: trophy.svg
